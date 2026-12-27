@@ -13,18 +13,18 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/version-v0.1.0-111111?style=flat-square&labelColor=333333" alt="version" />
-  <a href="https://07ryzx.github.io/tinytri/"><img src="https://img.shields.io/badge/website-07ryzx.github.io%2Ftinytri-222222?style=flat-square&labelColor=444444" alt="website" /></a>
+  <a href="https://7r1ft.github.io/tinytri/"><img src="https://img.shields.io/badge/website-7r1ft.github.io%2Ftinytri-222222?style=flat-square&labelColor=444444" alt="website" /></a>
   <img src="https://img.shields.io/badge/platforms-Windows%20%7C%20WebAssembly-111111?style=flat-square&labelColor=333333" alt="platforms" />
   <img src="https://img.shields.io/badge/gpu-Vulkan%20SPIR--V-111111?style=flat-square&labelColor=333333" alt="gpu backend" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-222222?style=flat-square&labelColor=444444" alt="license" /></a>
 </p>
 
 <p align="center">
-  <a href="https://07ryzx.github.io/tinytri/">Website</a> ·
+  <a href="https://7r1ft.github.io/tinytri/">Website</a> ·
   <a href="docs/index.html">Docs</a> ·
-  <a href="https://07ryzx.github.io/tinytri/webplay/">Webplay</a> ·
+  <a href="https://7r1ft.github.io/tinytri/webplay/">Webplay</a> ·
   <a href="#comparison">Comparison</a> ·
-  <a href="https://github.com/07ryzx/tinytri/releases">Releases</a>
+  <a href="https://github.com/7r1ft/tinytri/releases">Releases</a>
 </p>
 
 ---

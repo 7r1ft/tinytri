@@ -1,5 +1,5 @@
 (() => {
-  const V = '7';
+  const V = '8';
   const BASE = new URL('.', document.currentScript.src);
   const canvas = document.getElementById('c');
   const ctx = canvas.getContext('2d', { alpha: false });
